@@ -57,12 +57,16 @@ Rscript r/crosscheck.R                                 # optional, needs the R p
 ```
 ## R cross-check
 `Rscript r/crosscheck.R` (fixest, TWFE-IV) reproduces the naive estimates exactly and lands close to the stacked-DiD
-causal estimates: 150 kW −2.24 (se 0.24) and 300 kW −1.62 (se 0.22) vs. truth −2.42 / −1.80; the 50 kW class is noisy
-(−1.92, se 0.86; truth −3.19).
+causal estimates:
 
  50 kW  naive -1.64 | IV -1.92 (se 0.86)
 150 kW  naive -1.12 | IV -2.24 (se 0.24)
 300 kW  naive -0.63 | IV -1.62 (se 0.22)
+## R Econometric Validation
+
+![R Elasticity Comparison]( <img width="583" height="697" alt="image" src="https://github.com/user-attachments/assets/a3b6cff8-3e11-4ef9-ac6c-935e27da74a1" />
+
+
 
 ## Honest caveats
 - Simulated data: open data have no price experiments. Real data would bring weaker instruments, spillovers and seasonality.
